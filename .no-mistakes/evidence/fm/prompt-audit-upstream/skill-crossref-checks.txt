@@ -1,0 +1,8 @@
+# cross-reference checks at c9766738
+.agents/skills/quiet/SKILL.md:57:  unchanged, exactly the procedure `/afk`'s "How to exit: the return" section
+.agents/skills/afk/SKILL.md:68:## How to exit: the return
+When Relay-linked work reaches a milestone or terminal state, load `fmx-respond`; before terminal teardown, use its promised-final reconciliation when a typed public commitment exists, otherwise post the final completion follow-up so the link clears even if earlier follow-ups were spent.
+This skill is the sole owner of the completion-follow-up procedure below; AGENTS.md §8 declares the load trigger for Relay-linked milestone or terminal wakes and reinforces the terminal final-follow-up step before teardown.
+Muse, Gemini, Rovo, Devin, Command Code, Polytoken, Cortex, Kiro, and Hermes are verified only for crewmate and scout work, never a secondmate or primary.
+# tests/fm-harness-adapter-references.test.sh
+ok - harness adapter routing artifact is normalized and every target is readable
